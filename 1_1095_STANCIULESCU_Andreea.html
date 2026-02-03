@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MINI PAINT</title>
+    <link rel="stylesheet" href="1_1095_STANCIULESCU_Andreea.css">
+</head>
+
+<body>
+    <h1>MINI PAINT</h1>
+
+    <div id="exportOptions">
+        <button id="undoBtn">↶ Undo</button>
+        <button id="redoBtn">↷ Redo</button>
+        <button id="exportPngBtn">Export PNG</button>
+        <button id="exportSvgBtn">Export SVG</button>
+    </div>
+
+    <div id="toolbar">
+        <label>
+            Instrument:
+            <select id="toolSelect">
+                <option value="ellipse">Elipsa</option>
+                <option value="rect">Dreptunghi</option>
+                <option value="line">Linie</option>
+            </select>
+        </label>
+
+        <label>
+            Culoare linie:
+            <input type="color" id="strokeColor" value="#000000">
+        </label>
+
+        <label>
+            Grosime linie:
+            <input type="range" id="lineWidth" min="1" max="20" value="3">
+            <span id="lineWidthValue">3</span>px
+        </label>
+
+        <label>
+            Culoare fundal:
+            <input type="color" id="bgColor" value="#ffffff">
+        </label>
+
+        <button id="clearBtn">Sterge</button>
+    </div>
+
+    <div id="mainLayout">
+        <aside id="sidePanel">
+            <h2>Figuri in desen</h2>
+            <ul id="shapeList"></ul>
+
+            <section id="shapeEditor">
+                <h3>Editare figura</h3>
+                <div class="field-row">
+                    <label>X: <input type="number" id="editX"></label>
+                    <label>Y: <input type="number" id="editY"></label>
+                </div>
+                <div class="field-row">
+                    <label>Latime: <input type="number" id="editW"></label>
+                    <label>Inaltime: <input type="number" id="editH"></label>
+                </div>
+                <button id="applyEditBtn">Aplica modificari</button>
+                <button id="deleteShapeBtn">Sterge figura</button>
+            </section>
+        </aside>
+
+        <canvas id="paint" width="800" height="500">
+            Browserul tau nu suporta canvas.
+        </canvas>
+    </div>
+
+    <script src="1_1095_STANCIULESCU_Andreea.js"></script>
+</body>
+
+</html>
